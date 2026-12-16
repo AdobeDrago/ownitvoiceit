@@ -104,3 +104,55 @@ footer .footer .footer-legal-nav a::before {
 footer .footer .footer-legal-nav li + li a::before {
   content: "|";
 }
+
+/* below 800px: stacked and centered — logo, social icons, copyright, legal links */
+@media (width < 800px) {
+  footer .footer .footer-social {
+    padding: 48px 0 0;
+  }
+
+  footer .footer .footer-legal {
+    padding: 24px 0 40px;
+  }
+
+  footer .footer .footer-social-inner {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  footer .footer .footer-brand {
+    height: 112px;
+  }
+
+  footer .footer .footer-social-nav ul {
+    justify-content: center;
+    column-gap: 20px;
+    margin-left: 0;
+  }
+
+  footer .footer .footer-social-nav a:any-link {
+    font-size: 32px;
+    line-height: 32px;
+  }
+
+  footer .footer .footer-copy {
+    max-width: 240px;
+    margin: 0 0 24px;
+  }
+
+  footer .footer .footer-legal-nav ul {
+    flex-direction: column;
+    align-items: center;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  footer .footer .footer-legal-nav li {
+    max-width: 240px;
+    margin: 0 0 16px;
+  }
+
+  footer .footer .footer-legal-nav li + li a::before {
+    content: none;
+  }
+}

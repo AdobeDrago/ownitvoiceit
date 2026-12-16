@@ -67,3 +67,92 @@ header .header .header-accent {
   margin-bottom: 8px;
   color: rgb(191 10 48);
 }
+
+/* below 1280px: tagline steps down to 96px */
+@media (width < 1280px) {
+  header .header .header-title {
+    top: auto;
+    bottom: 40px;
+  }
+
+  header .header h1 {
+    font-size: 96px;
+    line-height: 96px;
+    letter-spacing: -2.4px;
+  }
+}
+
+/* below 1024px: shorter header, smaller logo, tagline at 72px */
+@media (width < 1024px) {
+  header .header {
+    height: 500px;
+  }
+
+  header .header .header-brand {
+    height: 144px;
+  }
+
+  header .header .header-flag {
+    height: 500px;
+  }
+
+  header .header h1 {
+    font-size: 72px;
+    line-height: 72px;
+    letter-spacing: -1.8px;
+  }
+}
+
+/* below 800px: scaled-down header (logo, flag and tagline) */
+@media (width < 800px) {
+  header .header {
+    height: 320px;
+  }
+
+  header .header .header-brand {
+    top: 20px;
+    left: 20px;
+    height: 96px;
+  }
+
+  header .header .header-flag {
+    height: 320px;
+  }
+
+  header .header .header-title {
+    top: 172px;
+    bottom: auto;
+  }
+
+  header .header h1 {
+    margin: 0;
+    font-size: 40px;
+    line-height: 40px;
+    letter-spacing: -1px;
+  }
+
+  header .header .header-accent {
+    margin-bottom: 0;
+  }
+}
+
+/* below 410px: smaller tagline, slightly shorter header */
+@media (width < 410px) {
+  header .header {
+    height: 300px;
+  }
+
+  header .header .header-flag {
+    height: 300px;
+  }
+
+  header .header .header-title {
+    top: 172px;
+  }
+
+  header .header h1 {
+    font-size: 26px;
+    line-height: 30px;
+    letter-spacing: -0.65px;
+  }
+}
