@@ -93,7 +93,25 @@ body.appear {
 
 /* reserve the header (logo + flag + tagline) height to avoid layout shift */
 header {
-  min-height: 657px;
+  min-height: 300px;
+}
+
+@media (width >= 410px) {
+  header {
+    min-height: 320px;
+  }
+}
+
+@media (width >= 800px) {
+  header {
+    min-height: 500px;
+  }
+}
+
+@media (width >= 1024px) {
+  header {
+    min-height: 657px;
+  }
 }
 
 header .header,
