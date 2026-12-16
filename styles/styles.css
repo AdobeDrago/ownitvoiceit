@@ -340,11 +340,11 @@ main .section.highlight {
 /* intro: centered statement under the header */
 main > .section.intro {
   margin: 0;
-  padding: 48px 0;
+  padding: 28px 0;
 }
 
 main > .section.intro > .default-content-wrapper {
-  max-width: 896px;
+  max-width: 95%;
   margin: 0 auto;
   padding: 0;
   text-align: center;
@@ -353,19 +353,63 @@ main > .section.intro > .default-content-wrapper {
 main > .section.intro h2 {
   margin: 0 0 20px;
   color: rgb(0 40 104);
-  font-size: 48px;
+  font-size: 20px;
   font-weight: 800;
-  line-height: 55px;
-  letter-spacing: -1.2px;
+  line-height: 28px;
+  letter-spacing: -0.5px;
 }
 
 main > .section.intro p {
   margin: 0 0 20px;
   color: rgb(88 89 91);
-  font-size: 30px;
+  font-size: 16px;
   font-weight: 600;
-  line-height: 40px;
-  letter-spacing: -0.75px;
+  line-height: 24px;
+  letter-spacing: -0.4px;
+}
+
+@media (width >= 290px) {
+  main > .section.intro h2 {
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: -0.6px;
+  }
+}
+
+@media (width >= 800px) {
+  main > .section.intro {
+    padding: 48px 0;
+  }
+
+  main > .section.intro > .default-content-wrapper {
+    max-width: 896px;
+  }
+
+  main > .section.intro h2 {
+    font-size: 36px;
+    line-height: 40px;
+    letter-spacing: -0.9px;
+  }
+
+  main > .section.intro p {
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: -0.6px;
+  }
+}
+
+@media (width >= 1024px) {
+  main > .section.intro h2 {
+    font-size: 48px;
+    line-height: 55px;
+    letter-spacing: -1.2px;
+  }
+
+  main > .section.intro p {
+    font-size: 30px;
+    line-height: 40px;
+    letter-spacing: -0.75px;
+  }
 }
 
 .sr-only {
@@ -380,14 +424,32 @@ main > .section.intro p {
   border: 0;
 }
 
-/* legal: long-form policy text in a 1280px container */
+/* legal: long-form policy text */
 main > .section.legal {
   margin: 40px 0;
 }
 
 main > .section.legal > div {
-  max-width: 1280px;
+  max-width: 290px;
   padding: 0 24px;
+}
+
+@media (width >= 800px) {
+  main > .section.legal > div {
+    max-width: 800px;
+  }
+}
+
+@media (width >= 1024px) {
+  main > .section.legal > div {
+    max-width: 1024px;
+  }
+}
+
+@media (width >= 1280px) {
+  main > .section.legal > div {
+    max-width: 1280px;
+  }
 }
 
 main > .section.legal h2,
@@ -422,6 +484,10 @@ main > .section.legal ol {
 
 main > .section.legal li {
   margin: 0 0 8px;
+}
+
+main > .section.legal li > p {
+  margin: 0;
 }
 
 main > .section.legal a:any-link {
